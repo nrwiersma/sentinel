@@ -23,6 +23,9 @@ esphome:
   friendly_name: ${friendly_name}
   comment: "Presence detection with light, temp and humidity sensors"
   name_add_mac_suffix: true
+  project:
+    name: nrwiersma.Sentinel
+    version: dev
 
 update:
   - platform: http_request
