@@ -1,7 +1,4 @@
 esphome:
-  project:
-    name: nrwiersma.Sentinel
-    version: "0.1.0"
   on_boot:
     - priority: 375
       then:
